@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro - Apuesta Segura</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <body class="registro">
+    <div class="registro-container">
+        <h1>Regístrate Aquí</h1>
+        
+        <form id="formRegistro">
+            <!-- Fila de Documento -->
+            <div class="fila-documento">
+                <div class="campo tipo">
+                    <label for="tipoDocumento">Tipo de documento</label>
+                    <select id="tipoDocumento" required>
+                        <option value="">-- Selecciona --</option>
+                        <option value="dni">DNI</option>
+                        <option value="pasaporte">Pasaporte</option>
+                        <option value="carnet">Carnet de Extranjería</option>
+                    </select>
+                </div>
+                <div class="campo numero">
+                    <label for="numDocumento">Número de documento</label>
+                    <input type="text" id="numDocumento" placeholder="Ingresa tu número" required>
+                </div>
+            </div>
+
+            <!-- Subtítulo con emoji -->
+            <p class="subtitulo">🪪 Ingresa tus nombres y apellidos exactamente como se muestran en tu documento.</p>
+
+            <!-- Fila de Nombres y Apellidos -->
+            <div class="fila-flex">
+                <div class="campo">
+                    <input type="text" id="nombres" placeholder="Nombres" required>
+                </div>
+                <div class="campo">
+                    <input type="text" id="apellidos" placeholder="Apellidos" required>
+                </div>
+            </div>
+
+            <!-- Fila de Fecha de Nacimiento y Género -->
+            <div class="fila-flex">
+                <div class="campo">
+                    <input type="date" id="fechaNacimiento" required>
+                </div>
+                <div class="campo">
+                    <select id="genero" required>
+                        <option value="" disabled selected>Género</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="femenino">Femenino</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Usuario -->
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" placeholder="Elige tu usuario" required>
+
+            <!-- Correo Electrónico -->
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="Ingresa tu correo" required>
+
+            <!-- Contraseña -->
+            <label for="password">Contraseña</label>
+            <input type="password" id="password" placeholder="Crea una contraseña" required>
+
+            <!-- Confirmar Contraseña -->
+            <label for="confirmPassword">Confirmar Contraseña</label>
+            <input type="password" id="confirmPassword" placeholder="Repite la contraseña" required>
+
+            <!-- Botón de Registro -->
+            <button type="submit">Registrarme</button>
+
+            <!-- Mensaje dinámico -->
+            <p id="mensaje" style="color:red; display:none;"></p>
+        </form>
+
+        <!-- Enlace a Login -->
+        <p class="Registro">
+            ¿Ya tienes cuenta? 
+            <a href="login.html">Inicia sesión aquí</a>
+        </p>
+    </div>
+<script>
+const formRegistro = document.getElementById("formRegistro");
+const mensaje = document.getElementById("mensaje");
+
+formRegistro.addEventListener("submit", function(e) {
+    e.preventDefault(); // Evita recargar la página
+
+    const usuario = document.getElementById("usuario").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    // Verifica si el usuario ya existe
+    if (localStorage.getItem(usuario) !== null) {
+        mensaje.style.display = "block";
+        mensaje.style.color = "red";
+        mensaje.textContent = "Ups, este usuario ya está registrado";
+    } else {
+        // Guarda los datos del usuario en localStorage
+        const datos = { usuario, email, password };
+        localStorage.setItem(usuario, JSON.stringify(datos));
+
+        mensaje.style.display = "block";
+        mensaje.style.color = "green";
+        mensaje.textContent = "¡Felicidades, estás registrado! Ahora puedes iniciar sesión.";
+        formRegistro.reset();
+    }
+});
+</script>
+
+</body>
+</html>
+
+
+
+

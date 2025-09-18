@@ -1,0 +1,371 @@
+/* 🎯 Fondo por defecto (Login y Registro) ,este sera el general en imagenes*/
+body.login ,
+body.registro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+
+  background:
+    url("../Imagenes/basquet.jpg") no-repeat left bottom,
+    url("../Imagenes/fuhu8itvtr61dtsrhjah.png") no-repeat right bottom,
+    url("../Imagenes/race-report_0004_2213398172-1-2.jpg") no-repeat center center;
+  background-size:
+    650px 450px,
+    650px 450px,
+    cover;
+  background-position:
+    left bottom,
+    right bottom,
+    center center;
+}
+
+/* 🏠 Fondo especial solo para la página de inicio */
+body.inicio {
+    background: url("../Imagenes/Max-Verstappen.jpg") no-repeat center center fixed; /* Cambia la ruta */
+    background-size: cover;       /* Que siempre cubra toda la pantalla */
+    background-attachment: fixed; /* Que no se mueva al hacer scroll o zoom */
+}
+
+
+
+.login-container{
+background-color: rgba(200,0,0,0.9);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    width: 350px;              /* vuelve a tu tamaño original */
+    text-align: center;
+    position: relative;        /* necesario para z-index */
+    z-index: 10;               /* encima del fondo */
+}
+.logo {
+    width: 160px;        /* tamaño del logo */
+    height: auto;        /* mantiene proporción */
+    display: block;      /* convierte la imagen en bloque */
+    margin: 0 auto 15px; /* 0 arriba, auto izquierda/derecha, 15px abajo */
+}
+/* Título */
+h1{
+width: 100%;       /* ocupa todo el ancho de la caja */
+text-align: center;
+
+font-size: 25px;
+font-family: 'Lucida Sans',  sans-serif;
+font-weight: bold;
+color: #f1c40f;
+position: relative;
+display: inline-block;
+overflow: hidden;
+}
+
+h1::after {
+content: '';
+position: absolute;
+top: 0;
+left: -75%;
+width: 50%;
+height: 100%;
+background: linear-gradient(120deg, transparent, rgba(255,255,255,0.7), transparent);
+animation: shine 3s infinite;
+}
+
+@keyframes shine {
+0% { left: -75%; }
+100% { left: 125%; }
+}
+
+
+
+/* Formulario en columna */
+form {
+    display: flex;
+    flex-direction: column; /* 🔑 uno debajo del otro */
+}
+
+/* Etiquetas */
+label {
+    margin: 8px 0 4px;
+    text-align: left;
+}
+
+/* Inputs */
+input {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Botón */
+button {
+    padding: 12px;
+    background: #079992;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #38ada9;
+}
+/*css registro*/
+/* Texto de registro */
+.registro {
+    margin-top: 15px;
+    font-size: 20px;
+    text-align: center;
+    color: #f81414f1;
+  
+}
+.registro a {
+    color: #079992;
+    text-decoration: none;
+    font-weight: bold;
+}
+.registro a:hover {
+    text-decoration: underline;
+}
+
+body.registro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.registro-container {
+    background-color: rgba(0, 40, 100, 0.9);
+    padding: 40px;             /* 👈 espacio interno cómodo */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(202, 13, 13, 0.836);
+    width: 500px;              /* 👈 ancho moderado, más que el login */
+    text-align: center;
+    
+    margin: 0 auto;            /* 👈 centrado horizontal */
+}
+
+
+select {
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 12px;
+  width: 100%;        /* ocupa todo el ancho como los inputs */
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 14px;
+}
+.registro-container h1 {
+  margin-top: 0px;  /* súbelo, puedes cambiar el valor */
+font-size: 26px;    /* tamaño del título */
+font-family: 'Lucida Sans', sans-serif;
+font-weight: bold;
+color: #f1c40f;
+text-align: center;
+}
+/* Solo afecta al bloque de tipo+numero */
+.fila-documento {
+  display: flex;   /* fila horizontal */
+  gap: 15px;       /* espacio entre select y input */
+  margin-bottom: 5px;
+}
+
+.fila-documento .campo {
+  flex: 1;         /* ambos del mismo tamaño */
+}
+.fila-documento {
+  display: flex;        /* los pone en horizontal */
+  gap: -2px;            /* espacio entre ellos */
+  margin-bottom: 0px;  /* separación con lo que sigue */
+}
+
+.fila-documento .tipo {
+  flex: 1;   /* select ocupa menos */
+}
+
+.fila-documento .numero {
+  flex: 1;   /* input ocupa más */
+   margin-top: 5px;   /* 🔹 baja un poco la caja */
+}
+
+.fila-documento select,
+.fila-documento input {
+  width: 100%;  /* llenan su espacio */
+}
+.subtitulo {
+font-size: 16px;     
+color: #0e0e0d;         
+  margin-top: -10;     /* espacio pequeño desde los documentos */
+  margin-bottom: 15px; /* separación con el siguiente campo */
+  text-align: justify;    /* alineado con los inputs */
+  font-style: normal;  /* opcional */
+    font-weight: bold;   /* 🔹 esto lo pone en negrita */
+    letter-spacing: -0.5px;
+    word-spacing: 0px;
+  background-color: #f2f2f2; /* 👈 color de fondo de la caja */
+  padding: 8px 12px;         /* espacio interno de la caja */
+  border-radius: 10px;        /* esquinas redondeadas */
+  border: 1px solid #ccc;    /* borde gris */
+  display: inline-block;     /* la caja solo ocupa el tamaño del texto */
+  margin-top: 8px;           /* espacio arriba */
+  margin-bottom: 15px;       /* espacio abajo */
+}
+.fila-nombres {
+    display: flex;
+    gap: 15px; /* espacio entre nombre y apellido */
+}
+.fila-flex {
+    display: flex;       /* Coloca los campos en fila */
+    gap: 20px;           /* Espacio entre campos */
+    width: 100%;         /* Ocupar todo el ancho del contenedor */
+    margin-bottom: 15px; /* Separación con siguiente campo */
+}
+
+.fila-flex .campo {
+    flex: 1;             /* Cada campo ocupa el mismo espacio */
+}
+
+.fila-flex .campo input,
+.fila-flex .campo select {
+    width: 100%;       /* Ocupa todo el ancho del contenedor */
+    padding: 12px;     /* Aumenta la altura de la cajita */
+    font-size: 16px;   /* Texto más grande */
+    box-sizing: border-box; /* Para que padding no rompa el ancho */
+    border-radius: 6px; /* Opcional: bordes redondeados */
+    border: 1px solid #ccc; /* Borde visible */
+    font-weight: bold;
+}
+/* CSS Inicio*/
+
+
+
+/* Barra superior fija */
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background: #1e1e2f;
+  color: #e9e7e7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 6px rgba(10, 48, 214, 0.3);
+  z-index: 1000;
+}
+
+/* Texto de bienvenida */
+.welcome {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Contenedor del perfil */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* Imagen de perfil */
+.profile-pic {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.9);
+}
+
+/* Botón/enlace de cerrar sesión */
+.logout-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #e74c3c;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+    margin-left: 10px; /* Mueve el botón hacia la izquierda */
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+.logout-btn {
+  position: relative;
+  left: -25px; /* mueve el botón hacia la izquierda */
+}
+
+/* Contenido principal */
+.main-content {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+/*menu deportes*/
+.sports-menu-vertical {
+  position: fixed;       /* Fija la barra al lado */
+  top: 0;
+  left: 0;
+  height: 100vh;         /* Ocupa toda la altura */
+  width: 200px;          /* Ancho de la barra */
+  background-color: rgba(0, 40, 100, 0.9);
+
+
+  box-shadow: 2px 0 8px rgba(0,0,0,0.5);
+  padding-top: 50px;     /* Espacio desde arriba */
+  z-index: 10;
+}
+
+.sports-menu-vertical ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column; /* Vertical */
+  align-items: flex-start;
+}
+
+.sports-menu-vertical ul li {
+  margin: 20px 0;  /* Espaciado entre opciones */
+}
+
+.sports-menu-vertical ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 25px;
+  padding: 10px 15px;
+  display: block;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.sports-menu-vertical ul li a:hover {
+  color: #ffcc00;
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 5px;
+}
+.main-content {
+  margin-left: 300px; /* un poco más que el ancho de la barra */
+  padding: 20px;
+}
+
+
+
+
+
+
+
+
