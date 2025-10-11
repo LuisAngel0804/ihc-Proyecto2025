@@ -268,41 +268,24 @@ color: #0e0e0d;
   font-weight: 600;
 }
 
-/* Contenedor del perfil */
+/* Contenedor del perfil y botones */
 .profile {
   display: flex;
-  align-items: center;
-  gap: 35px;
+  align-items: center;     /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+  gap: 25px;               /* espacio entre cada elemento */
 }
-
-/* Imagen de perfil */
+/*perfil*/
 .profile-pic {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid rgba(255,255,255,0.9);
-}
+  width: 50px;               /* tamaño del avatar */
+  height: 50px;
+  border-radius: 50%;        /* hace la imagen circular */
+  object-fit: cover;         /* recorta la imagen sin deformarla */
+  border: 3px solid #ffffff; /* borde blanco alrededor */
+  box-shadow: 0 0 5px rgba(0,0,0,0.3); /* sombra suave */
+  background-color: #222;    /* color de fondo si no hay imagen */
+   margin-top: 0px; /* 🔽 Baja el círculo (ajusta el número a gusto) */
 
-/* Botón/enlace de cerrar sesión */
-.logout-btn {
-  display: inline-block;
-  text-decoration: none;
-  background: #e74c3c;
-  color: #fff;
-  padding: 8px 12px;
-  border-radius: 6px;
-  font-size: 0.95rem;
-  transition: background 0.2s ease;
-    margin-left: 10px; /* Mueve el botón hacia la izquierda */
-}
-
-.logout-btn:hover {
-  background: #c0392b;
-}
-.logout-btn {
-  position: relative;
-  left: -25px; /* mueve el botón hacia la izquierda */
 }
 
 /* Contenido principal */
@@ -361,6 +344,47 @@ color: #0e0e0d;
   margin-left: 300px; /* un poco más que el ancho de la barra */
   padding: 20px;
 }
+/* Botón Recargar */
+.apuesta-btn {
+  background-color: #eb7608;
+  color: #1b1b1ad3;
+  border: 1px solid #e67e22;   /* 🔸 borde más delgado */
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 0 10px;       /* margen uniforme a ambos lados */
+  position: relative;
+  top: -3px;
+  transition: 0.3s;
+}
+/* Botón Cerrar sesión */
+#logout-btn {
+  background-color: #eb7608;
+  color: #1b1b1ad3;
+  border: 1px solid #e67e22;   /* 🔸 borde más delgado */
+  padding: 5px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 0 10px;
+  position: relative;
+  top: -3px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+/* (Opcional) efecto hover igual al de Recargar */
+#logout-btn:hover {
+  background-color: #f28a0a;
+  color: #fff;
+}
+
+
+
+
+
 
 
 

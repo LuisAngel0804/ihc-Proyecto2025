@@ -88,34 +88,56 @@
 const formRegistro = document.getElementById("formRegistro");
 const mensaje = document.getElementById("mensaje");
 
+function showMsg(text, color = "red") {
+  if (!mensaje) return;
+  mensaje.style.display = "block";
+  mensaje.style.color = color;
+  mensaje.textContent = text;
+}
+
 formRegistro.addEventListener("submit", function(e) {
-    e.preventDefault(); // Evita recargar la página
+  e.preventDefault(); // Evita recargar la página
 
-    const usuario = document.getElementById("usuario").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value.trim();
+  // ✅ NUEVO: toma nombres y apellidos del formulario
+  const nombres   = document.getElementById("nombres").value.trim();
+  const apellidos = document.getElementById("apellidos").value.trim();
 
-    // Verifica si el usuario ya existe
-    if (localStorage.getItem(usuario) !== null) {
-        mensaje.style.display = "block";
-        mensaje.style.color = "red";
-        mensaje.textContent = "Ups, este usuario ya está registrado";
-    } else {
-        // Guarda los datos del usuario en localStorage
-        const datos = { usuario, email, password };
-        localStorage.setItem(usuario, JSON.stringify(datos));
+  const usuario  = document.getElementById("usuario").value.trim();
+  const email    = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value.trim();
+  const confirmPassword = document.getElementById("confirmPassword").value.trim();
+  const generoRaw = document.getElementById("genero").value;
+  const genero = (generoRaw || "").toLowerCase(); // "masculino" | "femenino"
 
-        mensaje.style.display = "block";
-        mensaje.style.color = "green";
-        mensaje.textContent = "¡Felicidades, estás registrado! Ahora puedes iniciar sesión.";
-        formRegistro.reset();
-    }
+  // 🔎 Validaciones mínimas (incluye nombres/apellidos)
+  if (!nombres || !apellidos || !usuario || !email || !password || !confirmPassword || !genero) {
+    showMsg("Por favor, completa todos los campos (incluye nombres, apellidos y género).");
+    return;
+  }
+
+  if (password !== confirmPassword) {
+    showMsg("Las contraseñas no coinciden.");
+    return;
+  }
+
+  // ❗ Evita duplicados
+  if (localStorage.getItem(usuario) !== null) {
+    showMsg("Ups, este usuario ya está registrado.");
+    return;
+  }
+
+  // 💾 Guarda TODOS los datos que necesitas después (incluye nombres/apellidos y género)
+  const datos = { usuario, email, password, genero, nombres, apellidos };
+  
+  localStorage.setItem(usuario, JSON.stringify(datos));
+
+  showMsg("¡Felicidades, estás registrado! Ahora puedes iniciar sesión.", "green");
+
+  // 🧹 Limpia y redirige
+  formRegistro.reset();
+  setTimeout(() => {
+    window.location.href = "login.html";
+  }, 1000);
 });
 </script>
-
-</body>
 </html>
-
-
-
-

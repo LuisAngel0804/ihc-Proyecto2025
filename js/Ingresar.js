@@ -1,42 +1,44 @@
 document.getElementById("loginForm").addEventListener("submit", function(event) {
-    event.preventDefault(); // Evita que se recargue la página
+  event.preventDefault();
 
-    // Obtenemos los valores del formulario
-    const usuario = document.getElementById("usuario").value.trim();
-    const password = document.getElementById("password").value.trim();
-    const mensaje = document.getElementById("mensaje");
+  const usuario  = document.getElementById("usuario").value.trim();
+  const password = document.getElementById("password").value.trim();
+  const mensaje  = document.getElementById("mensaje");
+  const submitBtn = this.querySelector('button[type="submit"]');
 
-    // Validación de campos vacíos
-    if (usuario === "" || password === "") {
-        mensaje.style.color = "red";
-        mensaje.textContent = "Por favor, completa todos los campos.";
-        return;
-    }
+  // Validación simple
+  if (usuario === "" || password === "") {
+    mensaje.style.color = "red";
+    mensaje.textContent = "Por favor, completa todos los campos.";
+    return;
+  }
 
-    // Recupera los datos del usuario desde localStorage
-    const datosGuardados = JSON.parse(localStorage.getItem(usuario));
+  // Lee del localStorage sin romper si no hay registro
+  const raw = localStorage.getItem(usuario);
+  const datosGuardados = raw ? JSON.parse(raw) : null;
 
-    if (!datosGuardados) {
-        // Usuario no registrado
-        mensaje.style.color = "black";
-        mensaje.textContent = "El usuario no existe. Regístrate primero.";
-    } else if (datosGuardados.password !== password) {
-        // Contraseña incorrecta
-        mensaje.style.color = "blue";
-        mensaje.textContent = "Contraseña incorrecta. Inténtalo de nuevo.";
-                setTimeout(() => {
-            location.reload();
-        }, 1000);
-    } else {
-        // Usuario y contraseña correctos
-        mensaje.style.color = "green";
-        mensaje.textContent = `¡Bienvenido ${usuario}! Redirigiendo...`;
-            localStorage.setItem("usuarioLogeado", usuario);
+  if (!datosGuardados) {
+    mensaje.style.color = "black";
+    mensaje.textContent = "El usuario no existe. Regístrate primero.";
+  } else if (datosGuardados.password !== password) {
+    mensaje.style.color = "blue";
+    mensaje.textContent = "Contraseña incorrecta. Inténtalo de nuevo.";
+    setTimeout(() => location.reload(), 1000);
+  } else {
+    // ✅ Login correcto: marcar sesión y redirigir en 1 segundo
+    localStorage.setItem('usuarioLogeado', usuario);
 
-        setTimeout(() => {
-            window.location.href = "Inicio.html"; 
-        }, 1500);
-    }
+    mensaje.style.color = "green";
+    mensaje.textContent = `¡Bienvenido, ${usuario}! Redirigiendo...`;
+
+    // Evita doble envío
+    if (submitBtn) submitBtn.disabled = true;
+
+    setTimeout(() => {
+      // Ajusta la ruta si tu inicio está en otra carpeta (por ej. 'paginas/inicio.html')
+      window.location.href = 'inicio.html';
+    }, 1000);
+  }
 });
 
 
