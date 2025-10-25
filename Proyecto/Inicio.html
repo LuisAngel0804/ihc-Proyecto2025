@@ -7,18 +7,23 @@
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body class="inicio">
+
+  <!-- 🟦 ENCABEZADO -->
   <header class="top-bar">
     <div class="welcome">
       Bienvenido, <span id="user-name">Usuario</span>
     </div>
+
     <div class="profile">
+      <p class="saldo">Saldo disponible: <span id="saldo-usuario">S/ 0.00</span></p>
       <a href="#" id="recargar-btn" class="apuesta-btn">Recargar</a>
-    <img id="imagen-perfil" class="profile-pic" alt="Perfil">
-    <button id="logout-btn" type="button">Cerrar sesión</button>
-<p id="msg-inicio"></p>
+      <img id="imagen-perfil" class="profile-pic" alt="Perfil">
+      <button id="logout-btn" type="button">Cerrar sesión</button>
+      <p id="msg-inicio"></p>
     </div>
   </header>
 
+  <!-- 🟨 MENÚ LATERAL -->
   <nav class="sports-menu-vertical">
     <ul>
       <li><a href="#">Fútbol</a></li>
@@ -29,19 +34,75 @@
       <li><a href="#">Esports</a></li>
     </ul>
   </nav>
-  <div id="logoutOverlay" class="logout-overlay" aria-hidden="true">
-  <div class="logout-card">
-    <div class="logout-brand">Apuesta Segura</div>
-    <div class="logout-sub">Cerrando sesión...</div>
-    <div class="progress-wrap">
-      <div id="logoutProgress" class="progress-bar"></div>
+
+  <!-- 🔴 MODAL DE RECARGA -->
+  <div id="recargaModal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar">&times;</span>
+    <h2>Selecciona tu método de recarga</h2>
+
+    <div class="metodos">
+      <div class="metodo">
+        <img src="../Imagenes/yape.png" alt="Yape">
+        <p>Yape</p>
+      </div>
+
+      <div class="metodo">
+        <img src="../Imagenes/plin.jpg" alt="Plin">
+        <p>Plin</p>
+      </div>
+
+      <div class="metodo">
+        <img src="../Imagenes/visa.avif" alt="Tarjeta de crédito">
+        <p>Tarjeta de crédito</p>
+      </div>
     </div>
   </div>
 </div>
+<div id="modalRecarga" class="modal" style="display: none;">
+  <div class="modal-content">
+    <span class="cerrar">&times;</span>
+    <span id="volverMetodo" class="flecha-retroceso">&#8592;</span>
 
-<script src="../js/inicio.js" defer></script>
+<h2 id="tituloRecarga">Recargar con ...</h2>
+<img id="logoMetodo" src="" alt="Logo del método" class="logo-metodo">
+
+    <p class="texto-monto">Ingresa el monto a recargar:</p>
+
+<!-- 🔹 Campos de tarjeta -->
+<div id="tarjetaDatos" class="tarjeta-datos" style="display: none;">
+  <label for="numeroTarjeta">Número de tarjeta:</label>
+  <input type="text" id="numeroTarjeta" maxlength="16" placeholder="Ingrese los 16 dígitos">
+
+  <label for="bancoTarjeta">Banco:</label>
+  <select id="bancoTarjeta">
+    <option value="">Seleccione su banco</option>
+    <option value="Bcp">BCP</option>
+    <option value="Bbva">BBVA</option>
+    <option value="Interbank">Interbank</option>
+  </select>
+</div>
+    <!-- 🔹 Montos -->
+    <div class="opciones-monto">
+      <button class="monto-opcion" data-monto="10">S/ 10</button>
+      <button class="monto-opcion" data-monto="20">S/ 20</button>
+      <button class="monto-opcion" data-monto="50">S/ 50</button>
+      <button class="monto-opcion" data-monto="100">S/ 100</button>
+    </div>
+
+    <div class="monto-manual">
+      <input type="number" id="montoRecarga" placeholder="Otro monto (S/)" min="1">
+    </div>
+
+    <button id="btnConfirmarRecarga">Recargar</button>
+  </div>
+</div>
+
+
+  <script src="../js/inicio.js" defer></script>
 </body>
 </html>
+
 
 
 
