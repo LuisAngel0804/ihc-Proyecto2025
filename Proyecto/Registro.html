@@ -130,6 +130,8 @@ formRegistro.addEventListener("submit", function(e) {
   const datos = { usuario, email, password, genero, nombres, apellidos };
   
   localStorage.setItem(usuario, JSON.stringify(datos));
+  localStorage.setItem(`saldo_${usuario}`, '0');
+
 
   showMsg("¡Felicidades, estás registrado! Ahora puedes iniciar sesión.", "green");
 

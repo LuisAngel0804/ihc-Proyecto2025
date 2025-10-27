@@ -27,6 +27,11 @@ document.getElementById("loginForm").addEventListener("submit", function(event) 
   } else {
     // ✅ Login correcto: marcar sesión y redirigir en 1 segundo
     localStorage.setItem('usuarioLogeado', usuario);
+    // ✅ Si el usuario no tiene saldo guardado, inicialízalo en 0
+if (!localStorage.getItem(`saldo_${usuario}`)) {
+  localStorage.setItem(`saldo_${usuario}`, '0');
+}
+
 
     mensaje.style.color = "green";
     mensaje.textContent = `¡Bienvenido, ${usuario}! Redirigiendo...`;

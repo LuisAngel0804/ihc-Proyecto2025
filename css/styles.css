@@ -503,11 +503,38 @@ color: #0e0e0d;
 }
 
 .metodo img {
-  width: 65px;               /* antes 80px */
+  width: 100px;               /* antes 80px */
   height: 65px;
   object-fit: contain;
   margin-bottom: 8px;
 }
+/* 🔹 Imagen del método (Yape, Plin o Tarjeta) dentro del segundo modal */
+#modalRecarga .logo-metodo {
+  display: block;
+  width: 180px;          /* ✅ agranda el tamaño del logo */
+  height: 180px;
+  object-fit: contain;   /* mantiene proporción sin deformar */
+  margin: 25px auto;     /* centra horizontalmente y deja espacio arriba y abajo */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 🔹 Si quieres tamaños distintos según el método */
+#modalRecarga .logo-metodo[src*="yape"] {
+  width: 200px;
+  height: 200px;
+}
+
+#modalRecarga .logo-metodo[src*="plin"] {
+  width: 190px;
+  height: 190px;
+}
+
+#modalRecarga .logo-metodo[src*="visa"],
+#modalRecarga .logo-metodo[src*="tarjeta"] {
+  width: 170px;
+  height: 120px;  /* 💳 más horizontal para logos tipo Visa */
+}
+
 
 .metodo p {
   margin: 0;
@@ -614,6 +641,11 @@ color: #0e0e0d;
   margin-top: 8px;
   color: #333;
 }
+.tarjeta-datos {
+  overflow: visible;
+  height: auto;
+}
+
 
 .tarjeta-datos input,
 .tarjeta-datos select {
@@ -624,6 +656,7 @@ color: #0e0e0d;
   border-radius: 6px;
   margin-top: 5px;
   font-size: 16px;
+  margin-left: 40px; 
 }
 .tarjeta-datos {
   margin-top: 100px; /* 🔹 aumenta este valor para bajarlo más */
@@ -643,13 +676,14 @@ color: #0e0e0d;
 .tarjeta-datos label[for="numeroTarjeta"] {
   margin-bottom: 10px; /* 🔹 reduce la distancia entre el título y el cuadro */
     font-size: 18px;     /* 🔹 agranda el tamaño de la letra */
+    margin-left: -1px;
 
 }
 .tarjeta-datos label[for="bancoTarjeta"] {
   font-size: 20px;     /* 🔹 aumenta el tamaño del texto */
   font-weight: 700;    /* 🔹 lo hace más grueso */
   color: #222;         /* 🔹 color oscuro elegante */
-  margin-top: 8px;    /* 🔹 espacio superior con respecto al campo anterior */
+  margin-top: -20px;    /* 🔹 espacio superior con respecto al campo anterior */
   margin-bottom: 6px;  /* 🔹 espacio inferior con el cuadro select */
   display: block;
   text-align: left;
@@ -667,7 +701,7 @@ color: #0e0e0d;
 .titulo-monto-tarjeta {
   font-size: 20px;
   font-weight: 700;
-  color: #222;
+  color: #af1f1f;
   margin-top: 10px;
   margin-bottom: 10px;
   text-align: left;
@@ -691,19 +725,517 @@ color: #0e0e0d;
 
 /* 🔹 Botón “Recargar” */
 #btnRecargarTarjeta {
+  display: block;
   background: #1976d2;
   color: white;
   border: none;
-  padding: 10px 25px;
+  padding: 12px 25px;
   border-radius: 8px;
   font-weight: 600;
   cursor: pointer;
+  margin: 20px auto; /* 🔹 centrado */
+    margin-top: 100px;  /* 🔹 aumenta este número para BAJAR el botón */
+
   transition: background 0.3s;
 }
 
 #btnRecargarTarjeta:hover {
-  background: #1565c0;
+  background: #125ab2;
 }
+/* 🔹 TARJETA DE CRÉDITO - SECCIÓN LIMPIA Y ORDENADA */
+.tarjeta-datos input {
+  margin-top: 40px;
+  text-align: center;
+  overflow: visible;
+  height: auto;
+    margin-left: 10px; /* ➡️ mueve hacia la derecha | usa valores negativos para izquierda */
+
+}
+
+/* 🔹 Título principal de la sección */
+.tarjeta-datos h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+    margin-top: -180px /* 🔹 aumenta para bajarlo, reduce o pon en negativo para subirlo */
+
+}
+
+/* 🔹 Etiquetas */
+.tarjeta-datos label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+  width: 80%;
+  max-width: 320px;
+  margin: 10px auto 5px auto;
+  font-size: 16px;
+}
+
+/* 🔹 Campos de texto y select */
+/* 🔹 Campo: Número de tarjeta */
+#numeroTarjeta {
+  position: relative;
+  left: -10px;       /* ➡️ Mueve a la derecha | usa -40px para mover a la izquierda */
+  top: -20px;           /* 🔼 Ajusta verticalmente si quieres subir o bajar */
+  width: 80%;
+  max-width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  display: block;
+  text-align: left;
+}
+
+/* 🔹 Selector: Banco */
+#bancoTarjeta {
+  position: relative;
+  left: -40px;       /* ➡️ Mueve un poco más o menos según necesites */
+  top: 0px;         /* 🔼 Sube o baja el select */
+  width: 80%;
+  max-width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  display: block;
+  text-align: left;
+}
+
+
+/* 🔹 Subtítulo “Seleccione un monto (opcional)” */
+.tarjeta-datos .titulo-monto-tarjeta {
+  margin-top: 35px; /* 🔹 Ajusta este valor para subir o bajar el título */
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #e21717;
+  text-align: center;
+}
+
+/* 🔹 Botones de monto */
+.tarjeta-datos .opciones-monto {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+/* 🔹 Campo “Otro monto” */
+.tarjeta-datos .monto-manual {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* 🔹 Input “Otro monto” */
+.tarjeta-datos .monto-manual input {
+  width: 220px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: right;
+}
+/* ========== 🟡 MODAL GENERAL ========== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+   width: 750px;
+  min-height: 800px;
+  border-radius: 14px;
+  padding: 35px 45px;
+  text-align: center;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+  position: relative;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ✨ Animación suave */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Botón cerrar (X) */
+.cerrar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+}
+.cerrar:hover { color: rgb(24, 22, 22); }
+
+/* Flecha retroceso */
+.flecha-retroceso {
+  position: absolute;
+  left: 20px;
+  top: 15px;
+  font-size: 26px;
+  cursor: pointer;
+  color: #dac938;
+  transition: 0.3s;
+}
+.flecha-retroceso:hover { color: #111; }
+
+/* Logo del método */
+.logo-metodo {
+  width: 80px;
+  height: 80px;
+  margin: 15px 0;
+  object-fit: contain;
+}
+
+/* Título general */
+.titulo-modal {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* ========== 🔵 SECCIONES DE RECARGA ========== */
+.seccion-recarga {
+  margin-top: 20px;
+  display: none;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Subtítulo */
+.seccion-recarga h3, .seccion-recarga h4 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* ========== 💰 BOTONES DE MONTO ========== */
+.opciones-monto {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0 15px 0;
+}
+
+.monto-opcion {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  color: #fff;
+}
+
+.monto-opcion:hover {
+  transform: scale(1.05);
+}
+
+.monto-opcion.activo {
+  border-color: #333;
+  background: #ffe082;
+  color: #111;
+}
+
+/* Campo de monto manual */
+.monto-manual input {
+  width: 200px;
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: right;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+/* ========== 💜 YAPE ========== */
+#recargaYape .monto-opcion {
+  background: #7b1fa2;
+}
+#recargaYape .monto-opcion:hover {
+  background: #9c27b0;
+}
+#btnRecargarYape {
+  background: #7b1fa2;
+  border: none;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#btnRecargarYape:hover { background: #9c27b0; }
+
+/* ========== 💚 PLIN ========== */
+#recargaPlin .monto-opcion {
+  background: #00c853;
+}
+#recargaPlin .monto-opcion:hover {
+  background: #00e676;
+}
+#btnRecargarPlin {
+  background: #00c853;
+  border: none;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#btnRecargarPlin:hover { background: #00e676; }
+
+/* ========== 💳 TARJETA ========== */
+#recargaTarjeta label {
+  display: block;
+  position: relative;
+  left: -80px;           /* mueve hacia la derecha */
+  top: -2px;            /* ligeramente arriba */
+  width: 80%;
+  margin: 10px auto 4px auto;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a237e;                     /* ✅ Azul oscuro elegante */
+  letter-spacing: 0.4px;
+  text-transform: capitalize; /* Hace: “Número De Tarjeta” */
+    margin-bottom: 6px;
+
+}
+
+
+
+/* 🔹 Campo de texto: Número de tarjeta */
+#recargaTarjeta input {
+  width: 80%;
+  max-width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+    font-weight: 600;                   /* un poco menos grueso para mantener equilibrio */
+
+  border-radius: 6px;
+  font-size: 16px;
+  display: block;
+  margin: 0 auto 12px auto;
+  position: relative;
+  left: -200px;   /* ➡️ Mueve a la derecha | usa negativo para izquierda */
+  top: 0;       /* 🔼 sube o baja */
+}
+
+/* 🔹 Selector: Banco */
+#recargaTarjeta select {
+  width: 80%;
+  max-width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 16px;
+  display: block;
+  margin: 0 auto 15px auto;
+  position: relative;
+  left: -210px;  /* mueve independiente del input */
+  top: 0;
+}
+
+/* 🔹 Estilo para el campo "Otro monto (S/)" dentro de Tarjeta de Crédito */
+#montoTarjeta {
+  display: block;          /* Ocupa toda la línea */
+  width: 260px;            /* Ancho exacto del campo */
+  height: 40px;            /* Alto del input */
+  margin-top: 25px;        /* Separación desde arriba */
+  margin-bottom: 15px;     /* Separación inferior */
+  margin-left: 1000px;       /* ⬅️ Mueve hacia la derecha */
+  padding: 8px 12px;       /* Espaciado interno */
+  border: 2px solid #1976d2; /* Azul Visa */
+  border-radius: 4px;      /* Bordes redondeados */
+  font-size: 18px;         /* Tamaño del texto */
+  text-align: center;      /* Centra el texto */
+  background-color: #f9f9f9; /* Fondo claro */
+  color: #333;             /* Color del texto */
+  transition: all 0.3s ease; /* Animación suave */
+}
+
+/* 🔹 Efecto al enfocar */
+#montoTarjeta:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 8px rgba(66, 165, 245, 0.5);
+  background-color: #fff;
+}
+
+/* 🔹 Placeholder centrado y más sutil */
+#montoTarjeta::placeholder {
+  color: #888;
+  font-style: italic;
+  text-align: center;
+  font-size: 16px;
+}
+
+#montoTarjeta {
+  position: relative;
+  transform: translateX(180px);  /* ➡️ mueve a la derecha */
+  /* Usa translateX(-60px) ⬅️ para mover hacia la izquierda */
+  transition: all 0.3s ease;
+}
+
+
+
+
+#recargaTarjeta .monto-opcion {
+  background: #1976d2;
+}
+#recargaTarjeta .monto-opcion:hover {
+  background: #42a5f5;
+}
+
+#btnRecargarTarjeta {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+#btnRecargarTarjeta:hover {
+  background: #125ab2;
+}
+/* ============================================
+   ✅ MODAL DE ÉXITO (Tercer modal)
+============================================ */
+#modalExito {
+  display: none; /* lo controla el JS */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 2000;
+
+  /* centrado */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: fadeIn 0.3s ease;
+}
+
+/* Contenedor interno */
+#modalExito .modal-content {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 15px 20px;           /* 🔹 controla el espacio interior */
+  width: 70%;                   /* 🔹 ancho relativo */
+  max-width: 260px;             /* 🔹 ancho máximo */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  animation: popUp 0.3s ease;
+
+  /* 🔹 centra todos los elementos (título, texto, botón) */
+  display: flex;
+  flex-direction: column;       /* los pone uno debajo del otro */
+  justify-content: center;      /* centra verticalmente dentro del modal */
+  align-items: center;          /* centra horizontalmente */
+  text-align: center;
+}
+
+
+
+/* Título principal */
+#modalExito h2 {
+  color: #28a745;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* Detalle del mensaje */
+#detalleRecarga {
+  font-size: 1rem;
+  color: #333;
+  margin: 15px 0 25px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+/* Botón cerrar */
+#btnCerrarExito {
+  background-color: #28a745;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(40, 167, 69, 0.3);
+}
+
+#btnCerrarExito:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popUp {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ✅ Versión responsive (celulares) */
+@media (max-width: 480px) {
+  #modalExito .modal-content {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  #modalExito h2 {
+    font-size: 1.5rem;
+  }
+
+  #btnCerrarExito {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
 
 
 
