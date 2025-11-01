@@ -15,15 +15,13 @@
     </div>
 
     <div class="profile">
-  <p class="saldo">
-    Saldo disponible: <span id="saldo-usuario">S/ 0.00</span>
-  </p>
-  <a href="#" id="recargar-btn" class="apuesta-btn">Recargar</a>
-  <img id="imagen-perfil" class="profile-pic" alt="Perfil">
-  <button id="logout-btn" type="button">Cerrar sesión</button>
-  <p id="msg-inicio"></p>
-</div>
-
+      <p class="saldo">
+        Saldo disponible: <span id="saldo-usuario">S/ 0.00</span>
+      </p>
+      <a href="#" id="recargar-btn" class="apuesta-btn">Recargar</a>
+      <img id="imagen-perfil" class="profile-pic" alt="Perfil">
+      <button id="logout-btn" type="button">Cerrar sesión</button>
+      <p id="msg-inicio"></p>
     </div>
   </header>
 
@@ -39,7 +37,465 @@
     </ul>
   </nav>
 
-  <!-- 🔴 MODAL DE RECARGA PRINCIPAL -->
+  <!-- 🖼️ PORTADA / BANNER PRINCIPAL -->
+  <section class="banner-inicio">
+    <div class="banner-texto">
+      <h1>¡Apuesta con confianza en tus deportes favoritos!</h1>
+      <p>Recargas instantáneas con Yape, Plin o Tarjeta 💳</p>
+    </div>
+  </section>
+
+  <!-- 🏠 CONTENIDO PRINCIPAL -->
+  <main class="contenido-inicio">
+
+    <!-- ⚽ Próximos eventos -->
+    <section class="eventos">
+      <h2>Próximos eventos deportivos</h2>
+      <div class="lista-eventos">
+        <!-- ⚽ Fútbol -->
+        <div class="evento">
+          <p><strong>Real Madrid</strong> vs <strong>Barcelona</strong></p>
+          <p>01 Nov 2025 - 3:00 PM</p>
+    <button class="btn-apostar" data-modal="modalFutbol1">Apostar</button>
+        </div>
+        <div class="evento">
+          <p><strong>PSG</strong> vs <strong>Liverpool</strong></p>
+          <p>02 Nov 2025 - 5:00 PM</p>
+    <button class="btn-apostar" data-modal="modalFutbol2">Apostar</button>
+        </div>
+        <div class="evento">
+          <p><strong>Alianza Lima</strong> vs <strong>Universitario</strong></p>
+          <p>03 Nov 2025 - 7:30 PM</p>
+    <button class="btn-apostar" data-modal="modalFutbol3">Apostar</button>
+        </div>
+
+        <div class="evento">
+        <p><strong>Lakers</strong> vs <strong>Warriors</strong></p>
+        <p>04 Nov 2025 - 8:00 PM</p>
+<button id="abrirBasket1" class="btn-apostar">Apostar</button>
+        </div>
+
+<div class="evento">
+  <p><strong>Celtics</strong> vs <strong>Bulls</strong></p>
+  <p>05 Nov 2025 - 6:30 PM</p>
+<button id="abrirBasket2" class="btn-apostar">Apostar</button>
+</div>
+
+
+        <!-- 🎾 Tenis -->
+        <div class="evento">
+          <p><strong>Djokovic</strong> vs <strong>Alcaraz</strong></p>
+          <p>06 Nov 2025 - 1:00 PM</p>
+          <button class="btn-apostar">Apostar</button>
+        </div>
+        <div class="evento">
+          <p><strong>Nadal</strong> vs <strong>Medvedev</strong></p>
+          <p>06 Nov 2025 - 3:30 PM</p>
+          <button class="btn-apostar">Apostar</button>
+        </div>
+
+        <!-- 🥊 Boxeo -->
+        <div class="evento">
+          <p><strong>Canelo Álvarez</strong> vs <strong>Benavidez</strong></p>
+          <p>08 Nov 2025 - 9:00 PM</p>
+          <button class="btn-apostar">Apostar</button>
+        </div>
+
+<!-- 🏎️ Fórmula 1 – Gran Premio de Brasil -->
+<div class="evento">
+  <p><strong>Gran Premio de Brasil</strong></p>
+  <p>09 Nov 2025 – 12:00 PM</p>
+  <button class="btn-apostar" id="abrirF1Modal">Ver pilotos & apostar</button>
+</div>
+
+
+        <!-- 🎮 Esports -->
+        <div class="evento">
+          <p><strong>Team Liquid</strong> vs <strong>Fnatic</strong> (LoL)</p>
+          <p>10 Nov 2025 - 4:00 PM</p>
+          <button class="btn-apostar">Apostar</button>
+        </div>
+        <div class="evento">
+          <p><strong>Vitality</strong> vs <strong>Natus Vincere</strong> (CS2)</p>
+          <p>10 Nov 2025 - 6:00 PM</p>
+          <button class="btn-apostar">Apostar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🏆 Últimos ganadores -->
+    <section class="ganadores">
+      <h2>🏆 Últimos ganadores</h2>
+      <ul>
+        <li><strong>María G.</strong> ganó S/ 250 en Fútbol ⚽</li>
+        <li><strong>Carlos R.</strong> ganó S/ 150 en Tenis 🎾</li>
+        <li><strong>Andrea P.</strong> ganó S/ 300 en Baloncesto 🏀</li>
+        <li><strong>Luis F.</strong> ganó S/ 500 en Fórmula 1 🏎️</li>
+        <li><strong>Sofía L.</strong> ganó S/ 220 en Esports 🎮</li>
+      </ul>
+    </section>
+
+    <!-- 🎁 Bonos y promociones -->
+    <section class="bonos">
+      <h2>🎁 Bonos y promociones</h2>
+      <div class="tarjetas-bonos">
+        <div class="bono">
+          <h3>Bono de bienvenida</h3>
+          <p>Duplica tu primera recarga hasta S/100.</p>
+        </div>
+        <div class="bono">
+          <h3>Amigos que apuestan</h3>
+          <p>Gana S/20 por cada amigo referido.</p>
+        </div>
+        <div class="bono">
+          <h3>Bonos diarios</h3>
+          <p>Recibe recompensas por jugar todos los días.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 📊 Resumen del usuario -->
+    <section class="resumen-usuario">
+      <h2>Tu actividad reciente</h2>
+      <ul>
+        <li>Última recarga: S/ 50 con Yape</li>
+        <li>Última apuesta: Barcelona vs Real Madrid</li>
+        <li>Saldo actual: <span id="saldo-usuario-mini">S/ 120.00</span></li>
+      </ul>
+    </section>
+    
+
+  </main>
+  <!-- 🏎️ Modal exclusivo del Gran Premio de Brasil -->
+<div id="modalGPBrasil" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="cerrar" id="cerrarGPBrasil">&times;</span>
+    <h2>Gran Premio de Brasil 2025 – Mercado de Apuestas</h2>
+
+    <div class="tabla-pilotos-cuotas">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+              <th>Piloto</th>
+              <th>Escudería</th> <!-- ✅ Añadido correctamente -->
+              <th>Cuota (ganador)</th>
+              <th>Cuota (podio)</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr><td>1</td><td>Lando Norris</td><td>McLaren</td><td>5.00</td><td>1.80</td></tr>
+            <tr><td>2</td><td>Charles Leclerc</td><td>Ferrari</td><td>9.00</td><td>2.50</td></tr>
+            <tr><td>3</td><td>Lewis Hamilton</td><td>Ferrari</td><td>10.00</td><td>3.00</td></tr>
+            <tr><td>4</td><td>George Russell</td><td>Mercedes</td><td>12.00</td><td>3.50</td></tr>
+            <tr><td>5</td><td>Max Verstappen</td><td>Red Bull Racing</td><td>3.50</td><td>1.40</td></tr>
+            <tr><td>6</td><td>Kimi Antonelli</td><td>Mercedes</td><td>25.00</td><td>6.00</td></tr>
+            <tr><td>7</td><td>Oscar Piastri</td><td>McLaren</td><td>7.00</td><td>2.00</td></tr>
+            <tr><td>8</td><td>Isack Hadjar</td><td>Racing Bulls</td><td>60.00</td><td>15.00</td></tr>
+            <tr><td>9</td><td>Oliver Bearman</td><td>Haas F1 Team</td><td>70.00</td><td>20.00</td></tr>
+            <tr><td>10</td><td>Yuki Tsunoda</td><td>Red Bull Racing</td><td>40.00</td><td>10.00</td></tr>
+            <tr><td>11</td><td>Esteban Ocon</td><td>Haas F1 Team</td><td>80.00</td><td>18.00</td></tr>
+            <tr><td>12</td><td>Carlos Sainz*</td><td>Williams</td><td>30.00</td><td>8.00</td></tr>
+            <tr><td>13</td><td>Nico Hülkenberg</td><td>Kick Sauber</td><td>90.00</td><td>25.00</td></tr>
+            <tr><td>14</td><td>Fernando Alonso</td><td>Aston Martin</td><td>20.00</td><td>5.00</td></tr>
+            <tr><td>15</td><td>Liam Lawson</td><td>Racing Bulls</td><td>85.00</td><td>22.00</td></tr>
+            <tr><td>16</td><td>Gabriel Bortoleto</td><td>Kick Sauber</td><td>95.00</td><td>28.00</td></tr>
+            <tr><td>17</td><td>Alexander Albon</td><td>Williams</td><td>45.00</td><td>12.00</td></tr>
+            <tr><td>18</td><td>Pierre Gasly</td><td>Alpine</td><td>60.00</td><td>15.00</td></tr>
+            <tr><td>19</td><td>Lance Stroll</td><td>Aston Martin</td><td>50.00</td><td>12.00</td></tr>
+            <tr><td>20</td><td>Franco Colapinto</td><td>Alpine</td><td>75.00</td><td>20.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel-apuesta">
+      <h3>Coloca tu apuesta</h3>
+      <label for="pilotoGPBrasil">Piloto:</label>
+      <select id="pilotoGPBrasil" class="select-pilotos">
+  <option value="">--Selecciona un piloto--</option>
+  <option value="Lando Norris" data-ganador="5.00" data-podio="1.80">Lando Norris — McLaren</option>
+  <option value="Charles Leclerc" data-ganador="9.00" data-podio="2.50">Charles Leclerc — Ferrari</option>
+  <option value="Lewis Hamilton" data-ganador="10.00" data-podio="3.00">Lewis Hamilton — Ferrari</option>
+  <option value="George Russell" data-ganador="12.00" data-podio="3.50">George Russell — Mercedes</option>
+  <option value="Max Verstappen" data-ganador="3.50" data-podio="1.40">Max Verstappen — Red Bull Racing</option>
+  <option value="Kimi Antonelli" data-ganador="25.00" data-podio="6.00">Kimi Antonelli — Mercedes</option>
+  <option value="Oscar Piastri" data-ganador="7.00" data-podio="2.00">Oscar Piastri — McLaren</option>
+  <option value="Isack Hadjar" data-ganador="60.00" data-podio="15.00">Isack Hadjar — Racing Bulls</option>
+  <option value="Oliver Bearman" data-ganador="70.00" data-podio="20.00">Oliver Bearman — Haas F1 Team</option>
+  <option value="Yuki Tsunoda" data-ganador="40.00" data-podio="10.00">Yuki Tsunoda — Red Bull Racing</option>
+  <option value="Esteban Ocon" data-ganador="80.00" data-podio="18.00">Esteban Ocon — Haas F1 Team</option>
+  <option value="Carlos Sainz" data-ganador="30.00" data-podio="8.00">Carlos Sainz* — Williams</option>
+  <option value="Nico Hülkenberg" data-ganador="90.00" data-podio="25.00">Nico Hülkenberg — Kick Sauber</option>
+  <option value="Fernando Alonso" data-ganador="20.00" data-podio="5.00">Fernando Alonso — Aston Martin</option>
+  <option value="Liam Lawson" data-ganador="85.00" data-podio="22.00">Liam Lawson — Racing Bulls</option>
+  <option value="Gabriel Bortoleto" data-ganador="95.00" data-podio="28.00">Gabriel Bortoleto — Kick Sauber</option>
+  <option value="Alexander Albon" data-ganador="45.00" data-podio="12.00">Alexander Albon — Williams</option>
+  <option value="Pierre Gasly" data-ganador="60.00" data-podio="15.00">Pierre Gasly — Alpine</option>
+  <option value="Lance Stroll" data-ganador="50.00" data-podio="12.00">Lance Stroll — Aston Martin</option>
+  <option value="Franco Colapinto" data-ganador="75.00" data-podio="20.00">Franco Colapinto — Alpine</option>
+</select>
+
+
+      <label>Tipo de apuesta:</label>
+      <div class="tipo-apuesta">
+        <label><input type="radio" name="tipoApuestaBrasil" value="ganador"> Ganador</label>
+        <label><input type="radio" name="tipoApuestaBrasil" value="podio"> Podio</label>
+      </div>
+
+      <label for="montoGPBrasil">Monto (S/):</label>
+      <input type="number" id="montoGPBrasil" placeholder="Ingresa monto" min="1">
+
+      <div class="resultado-apuesta">
+        <p>Cuota: <span id="cuotaBrasil">–</span></p>
+        <p>Ganancia posible: <span id="gananciaBrasil">S/ 0.00</span></p>
+      </div>
+
+      <button id="btnConfirmarBrasil" class="btn-apostar">Confirmar apuesta</button>
+    </div>
+  </div>
+</div>
+<!-- ⚽ MODAL FÚTBOL 1 -->
+<div id="modalFutbol1" class="modal" style="display:none;">
+  <div class="modal-content modal-futbol">
+    <span class="cerrar" onclick="cerrarModal('modalFutbol1')">&times;</span>
+
+    <header class="encabezado-apuesta">
+      <h2>⚽ Real Madrid vs Barcelona</h2>
+      <p>01 Nov 2025 — 3:00 PM</p>
+    </header>
+
+    <section class="bloque-cuotas">
+      <h3>Selecciona tu predicción</h3>
+      <div class="opciones-cuotas">
+        <div class="opcion" data-cuota="2.10" data-label="Gana Real Madrid">
+          <span class="resultado">Real Madrid</span>
+          <span class="cuota">2.10</span>
+        </div>
+        <div class="opcion" data-cuota="3.40" data-label="Empate">
+          <span class="resultado">Empate</span>
+          <span class="cuota">3.40</span>
+        </div>
+        <div class="opcion" data-cuota="2.75" data-label="Gana Barcelona">
+          <span class="resultado">Barcelona</span>
+          <span class="cuota">2.75</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-apuesta">
+      <h3>Detalles de tu apuesta</h3>
+
+      <div class="campo">
+        <label>Resultado seleccionado</label>
+        <input type="text" id="resultadoFutbol1" readonly placeholder="Selecciona una opción">
+      </div>
+
+      <div class="campo">
+        <label>Monto (S/)</label>
+        <input type="number" id="montoFutbol1" placeholder="Ej. 50" min="1">
+      </div>
+
+      <div class="resumen-apuesta">
+        <p>Cuota: <span id="cuotaFutbol1">–</span></p>
+        <p>Ganancia posible: <span id="gananciaFutbol1">S/ 0.00</span></p>
+      </div>
+
+      <button class="btn-confirmar" onclick="confirmarApuesta('1')">Confirmar apuesta</button>
+    </section>
+  </div>
+</div>
+
+
+<!-- ⚽ MODAL FÚTBOL ORDENADO -->
+<div id="modalFutbol2" class="modal" style="display:none;">
+    <div class="modal-content modal-futbol">
+    <span class="cerrar" onclick="cerrarModal('modalFutbol2')">&times;</span>
+
+    <!-- 🏟️ ENCABEZADO -->
+    <header class="encabezado-apuesta">
+      <h2>⚽ PSG vs Liverpool</h2>
+      <p>02 Nov 2025 — 5:00 PM</p>
+    </header>
+
+    <!-- 💸 SECCIÓN DE CUOTAS -->
+    <section class="bloque-cuotas">
+      <h3>Selecciona tu predicción</h3>
+      <div class="opciones-cuotas">
+        <div class="opcion" data-cuota="2.30" data-label="Gana PSG">
+          <span class="resultado">Gana PSG</span>
+          <span class="cuota">2.30</span>
+        </div>
+        <div class="opcion" data-cuota="3.60" data-label="Empate">
+          <span class="resultado">Empate</span>
+          <span class="cuota">3.60</span>
+        </div>
+        <div class="opcion" data-cuota="2.60" data-label="Gana Liverpool">
+          <span class="resultado">Gana Liverpool</span>
+          <span class="cuota">2.60</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 💰 SECCIÓN DE APUESTA -->
+    <section class="bloque-apuesta">
+      <h3>Detalles de tu apuesta</h3>
+
+      <div class="campo">
+        <label>Resultado seleccionado</label>
+        <input type="text" id="resultadoFutbol2" readonly placeholder="Selecciona una opción">
+      </div>
+
+      <div class="campo">
+        <label>Monto (S/)</label>
+        <input type="number" id="montoFutbol2" placeholder="Ej. 50" min="1">
+      </div>
+
+      <div class="resumen-apuesta">
+        <div>
+          <p>Cuota</p>
+          <span id="cuotaFutbol2">–</span>
+        </div>
+        <div>
+          <p>Ganancia posible</p>
+          <span id="gananciaFutbol2">S/ 0.00</span>
+        </div>
+      </div>
+
+      <button class="btn-confirmar" onclick="confirmarApuesta('2')">Confirmar apuesta</button>
+    </section>
+  </div>
+</div>
+<!-- ⚽ MODAL FÚTBOL ORDENADO -->
+<div id="modalFutbol3" class="modal" style="display:none;">
+  <div class="modal-content modal-futbol">
+    <span class="cerrar" onclick="cerrarModal('modalFutbol3')">&times;</span>
+
+    <header class="encabezado-apuesta">
+      <h2>⚽ Alianza Lima vs Universitario</h2>
+      <p>03 Nov 2025 — 7:30 PM</p>
+    </header>
+
+    <section class="bloque-cuotas">
+      <h3>Selecciona tu predicción</h3>
+      <div class="opciones-cuotas">
+        <div class="opcion" data-cuota="2.45" data-label="Gana Alianza Lima">
+          <span class="resultado">Gana Alianza Lima</span>
+          <span class="cuota">2.45</span>
+        </div>
+        <div class="opcion" data-cuota="3.10" data-label="Empate">
+          <span class="resultado">Empate</span>
+          <span class="cuota">3.10</span>
+        </div>
+        <div class="opcion" data-cuota="2.75" data-label="Gana Universitario">
+          <span class="resultado">Gana Universitario</span>
+          <span class="cuota">2.75</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-apuesta">
+      <h3>Detalles de tu apuesta</h3>
+      <div class="campo">
+        <label>Resultado seleccionado</label>
+        <input type="text" id="resultadoFutbol3" readonly placeholder="Selecciona una opción">
+      </div>
+
+      <div class="campo">
+        <label>Monto (S/)</label>
+        <input type="number" id="montoFutbol3" placeholder="Ej. 50" min="1">
+      </div>
+
+      <div class="resumen-apuesta">
+        <div>
+          <p>Cuota</p>
+          <span id="cuotaFutbol3">–</span>
+        </div>
+        <div>
+          <p>Ganancia posible</p>
+          <span id="gananciaFutbol3">S/ 0.00</span>
+        </div>
+      </div>
+
+<button class="btn-confirmar" onclick="confirmarApuesta('3')">Confirmar apuesta</button>
+    </section>
+  </div>
+</div>
+ <!-- 🏀 MODAL BALONCESTO 1 -->
+  <div id="modalBasket1" class="modal" style="display:none;">
+    <div class="modal-content modal-futbol">
+      <span class="cerrar" onclick="cerrarModal('modalBasket1')">&times;</span>
+      <h2>🏀 Lakers vs Warriors</h2>
+      <p class="hora-partido">04 Nov 2025 – 8:00 PM</p>
+
+      <div class="tabla-cuotas-futbol">
+        <table>
+          <thead>
+            <tr><th>Resultado</th><th>Cuota</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Gana Lakers</td><td data-cuota="1.95">1.95</td></tr>
+            <tr><td>Empate</td><td data-cuota="12.00">12.00</td></tr>
+            <tr><td>Gana Warriors</td><td data-cuota="2.10">2.10</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel-apuesta-futbol">
+        <label>Resultado:</label>
+        <input type="text" id="resultadoBasket1" readonly placeholder="Selecciona una opción">
+        <label>Monto (S/):</label>
+        <input type="number" id="montoBasket1" placeholder="Ingresa el monto" min="1">
+        <div class="resultado-apuesta">
+          <p>Cuota: <span id="cuotaBasket1">–</span></p>
+          <p>Ganancia posible: <span id="gananciaBasket1">S/ 0.00</span></p>
+        </div>
+        <button class="btn-confirmar" onclick="confirmarApuestaBasket('1')">Confirmar apuesta</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🏀 MODAL BALONCESTO 2 -->
+  <div id="modalBasket2" class="modal" style="display:none;">
+    <div class="modal-content modal-futbol">
+      <span class="cerrar" onclick="cerrarModal('modalBasket2')">&times;</span>
+      <h2>🏀 Celtics vs Bulls</h2>
+      <p class="hora-partido">05 Nov 2025 – 6:30 PM</p>
+
+      <div class="tabla-cuotas-futbol">
+        <table>
+          <thead>
+            <tr><th>Resultado</th><th>Cuota</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Gana Celtics</td><td data-cuota="1.85">1.85</td></tr>
+            <tr><td>Empate</td><td data-cuota="15.00">15.00</td></tr>
+            <tr><td>Gana Bulls</td><td data-cuota="2.25">2.25</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel-apuesta-futbol">
+        <label>Resultado:</label>
+        <input type="text" id="resultadoBasket2" readonly placeholder="Selecciona una opción">
+        <label>Monto (S/):</label>
+        <input type="number" id="montoBasket2" placeholder="Ingresa el monto" min="1">
+        <div class="resultado-apuesta">
+          <p>Cuota: <span id="cuotaBasket2">–</span></p>
+          <p>Ganancia posible: <span id="gananciaBasket2">S/ 0.00</span></p>
+        </div>
+        <button class="btn-confirmar" onclick="confirmarApuestaBasket('2')">Confirmar apuesta</button>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+  <!-- ⚫ Pie de página -->
+  <footer class="footer">
+    <p>© 2025 Apuesta Segura. Todos los derechos reservados.</p>
+    <p><a href="#">Términos y condiciones</a> | <a href="#">Ayuda</a> | <a href="#">Contacto</a></p>
+  </footer>
+<!-- 🔴 MODAL DE RECARGA PRINCIPAL -->
 <div id="recargaModal" class="modal">
   <div class="modal-content">
     <span class="cerrar">&times;</span>
@@ -67,18 +523,15 @@
 <!-- 🔵 MODAL SECUNDARIO -->
 <div id="modalRecarga" class="modal" style="display: none;">
   <div class="modal-content">
-    <!-- Botones de cierre y retroceso -->
     <span class="cerrar">&times;</span>
     <span id="volverMetodo" class="flecha-retroceso">&#8592;</span>
 
-    <!-- 🧩 Contenido general -->
     <h2 id="tituloRecarga" class="titulo-modal">Recargar con ...</h2>
     <img id="logoMetodo" src="" alt="Logo del método" class="logo-metodo">
 
     <!-- 🔹 Sección Yape -->
     <div id="recargaYape" class="seccion-recarga" style="display:none;">
       <h3>Recargar con Yape</h3>
-
       <h4>Seleccione un monto</h4>
       <div class="opciones-monto">
         <button class="monto-opcion" data-monto="10">S/ 10</button>
@@ -86,18 +539,15 @@
         <button class="monto-opcion" data-monto="50">S/ 50</button>
         <button class="monto-opcion" data-monto="100">S/ 100</button>
       </div>
-
       <div class="monto-manual">
         <input type="number" id="montoYape" placeholder="Otro monto (S/)" min="1">
       </div>
-
       <button id="btnRecargarYape" class="btn-recargar">Recargar con Yape</button>
     </div>
 
     <!-- 🔹 Sección Plin -->
     <div id="recargaPlin" class="seccion-recarga" style="display:none;">
       <h3>Recargar con Plin</h3>
-
       <h4>Seleccione un monto</h4>
       <div class="opciones-monto">
         <button class="monto-opcion" data-monto="10">S/ 10</button>
@@ -105,11 +555,9 @@
         <button class="monto-opcion" data-monto="50">S/ 50</button>
         <button class="monto-opcion" data-monto="100">S/ 100</button>
       </div>
-
       <div class="monto-manual">
         <input type="number" id="montoPlin" placeholder="Otro monto (S/)" min="1">
       </div>
-
       <button id="btnRecargarPlin" class="btn-recargar">Recargar con Plin</button>
     </div>
 
@@ -145,7 +593,7 @@
   </div>
 </div>
 
-<!-- 🔹 Modal de éxito -->
+<!-- ✅ MODAL DE ÉXITO -->
 <div id="modalExito" class="modal" style="display: none;">
   <div class="modal-content modal-exito">
     <h2>✅ Recarga Exitosa</h2>
@@ -154,9 +602,11 @@
   </div>
 </div>
 
+<!-- 📜 SCRIPT -->
 <script src="../js/inicio.js" defer></script>
-</body>
-</html>
+
+
+
 
 
 

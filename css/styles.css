@@ -1229,6 +1229,956 @@ color: #0e0e0d;
   }
 }
 
+/* 🏠 SECCIONES DEL INICIO ------------------------- */
+
+/* 🏠 SECCIONES DEL INICIO ------------------------- */
+
+/* Contenedor principal */
+.contenido-inicio {
+  margin-left: 220px;
+  padding: 40px 60px;
+  background: #0b1c24; /* fondo base oscuro */
+  color: #fff;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🖼️ Banner principal */
+.banner-inicio {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  padding: 80px 40px;
+  text-align: center;
+  margin: 40px auto 60px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.banner-inicio h1 {
+  font-size: 2.5rem;
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+.banner-inicio p {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+}
+
+.btn-principal {
+  background: #00b894;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-principal:hover {
+  background: #009874;
+}
+
+/* ⚽ Próximos eventos */
+.eventos {
+  margin-bottom: 60px;
+  background: rgba(18, 43, 53, 0.45);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+}
+
+.eventos h2 {
+  color: #00ffcc;
+  border-left: 5px solid #00b894;
+  padding-left: 12px;
+  margin-bottom: 25px;
+}
+
+.lista-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.evento {
+  background: rgba(18, 43, 53, 0.6);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.evento:hover {
+  transform: scale(1.03);
+}
+
+.evento p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #e0e0e0;
+}
+
+.btn-apostar {
+  background: #00b894;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-apostar:hover {
+  background: #00a07d;
+}
+
+/* 🏆 Últimos ganadores */
+.ganadores {
+  background: #162f3a;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 1; /* ✅ más bajo que el modal */
+}
+
+
+.ganadores h2 {
+  color: #ffd700;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.ganadores ul {
+  list-style: none;
+  padding: 0;
+}
+
+.ganadores li {
+  margin: 8px 0;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+/* 🎁 Bonos y promociones */
+.bonos {
+  margin-bottom: 60px;
+  background: rgba(23, 57, 70, 0.45);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.bonos h2 {
+  color: #ffdf6c;
+  border-left: 5px solid #f1c40f;
+  padding-left: 12px;
+  margin-bottom: 25px;
+}
+
+.tarjetas-bonos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.bono {
+  background: rgba(23, 57, 70, 0.6);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.bono:hover {
+  transform: translateY(-5px);
+}
+
+.bono h3 {
+  color: #00ffcc;
+  margin-bottom: 8px;
+}
+
+.bono p {
+  color: #cfd8dc;
+  font-size: 0.95rem;
+}
+
+/* 📊 Resumen del usuario */
+.resumen-usuario {
+  background: rgba(15, 38, 47, 0.5);
+  backdrop-filter: blur(6px);
+  border-left: 4px solid #00b894;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 60px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.resumen-usuario h2 {
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+
+.resumen-usuario ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resumen-usuario li {
+  color: #d8d8d8;
+  margin-bottom: 8px;
+}
+
+/* ⚫ Pie de página */
+.footer {
+  background: rgba(8, 21, 27, 0.7);
+  backdrop-filter: blur(5px);
+  color: #ccc;
+  text-align: center;
+  padding: 20px 10px;
+  border-top: 1px solid #1f3a44;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #00ffcc;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+/*pilotos*/
+.lista-pilotos {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+.apuestas-f1 {
+  margin-bottom: 20px;
+  color: #cfd8dc;
+}
+/* 🏁 MODAL GRAN PREMIO DE BRASIL ------------------------------ */
+
+#modalGPBrasil {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(10px);
+  z-index: 99999;
+  animation: fadeInModal 0.4s ease;
+  overflow-y: auto; /* 🔹 Permite scroll vertical del modal */
+  padding: 60px 0; /* 🔹 Espacio arriba y abajo */
+}
+
+/* Contenedor interno del modal */
+#modalGPBrasil .modal-content {
+  background: rgba(15, 35, 45, 0.8);
+  border: 1px solid rgba(0,255,204,0.4);
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 800px;
+  width: 90%;
+  box-shadow: 0 0 30px rgba(0,255,204,0.3);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  animation: slideUpModal 0.4s ease;
+  max-height: 85vh; /* 🔹 Altura máxima visible */
+  overflow-y: auto; /* 🔹 Scroll interno dentro del modal */
+}
+
+/* Scrollbar elegante dentro del modal */
+#modalGPBrasil .modal-content::-webkit-scrollbar {
+  width: 10px;
+}
+#modalGPBrasil .modal-content::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00ffcc, #00b894);
+  border-radius: 6px;
+}
+#modalGPBrasil .modal-content::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+}
+
+
+/* ✖️ Botón de cerrar */
+#modalGPBrasil .cerrar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.8rem;
+  color: #00ffcc;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+#modalGPBrasil .cerrar:hover {
+  transform: scale(1.2);
+  color: #ffdf6c;
+}
+
+/* 🏎️ Título */
+#modalGPBrasil h2 {
+  text-align: center;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #00ffcc;
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.3);
+  margin-bottom: 30px;
+}
+
+/* 📊 Tabla de cuotas */
+.tabla-pilotos-cuotas table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.tabla-pilotos-cuotas th {
+  background: rgba(0, 255, 204, 0.1);
+  color: #ffdf6c;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tabla-pilotos-cuotas td {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: #e0e0e0;
+  font-size: 0.95rem;
+}
+
+.tabla-pilotos-cuotas tr:hover {
+  background: rgba(0, 255, 204, 0.08);
+  transition: background 0.2s ease;
+}
+
+/* 🏎️ Scroll elegante en la tabla de pilotos */
+.tabla-pilotos-cuotas {
+  max-height: 330px;
+  overflow-y: auto;
+  border: 1px solid rgba(0,255,204,0.2);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  background: rgba(0,0,0,0.2);
+}
+
+/* Scrollbar personalizado */
+.tabla-pilotos-cuotas::-webkit-scrollbar {
+  width: 10px;
+}
+.tabla-pilotos-cuotas::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00ffcc, #00b894);
+  border-radius: 8px;
+}
+.tabla-pilotos-cuotas::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+}
+
+/* 🎯 Panel de apuesta */
+.panel-apuesta {
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 25px 20px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 204, 0.05);
+}
+
+.panel-apuesta h3 {
+  color: #ffdf6c;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+/* Campos de selección */
+.panel-apuesta label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 500;
+  color: #cfd8dc;
+}
+
+/* 🎯 Estilo moderno para campos del panel de apuesta */
+.panel-apuesta select,
+.panel-apuesta input[type="number"],
+.panel-apuesta input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 204, 0.4);
+  background: rgba(10, 30, 40, 0.8);
+  color: #e0f7fa;
+  font-size: 1rem;
+  font-weight: 500;
+  outline: none;
+  margin-bottom: 14px;
+  transition: 
+    border 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease,
+    transform 0.2s ease;
+}
+
+/* 💡 Efecto al pasar el mouse o enfocar */
+.panel-apuesta select:hover,
+.panel-apuesta input[type="number"]:hover,
+.panel-apuesta input[type="text"]:hover {
+  background: rgba(0, 255, 204, 0.1);
+  border-color: #00ffcc;
+  transform: translateY(-1px);
+}
+
+/* ✨ Efecto activo (focus) */
+.panel-apuesta select:focus,
+.panel-apuesta input[type="number"]:focus,
+.panel-apuesta input[type="text"]:focus {
+  border-color: #00e6b8;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.3);
+  background: rgba(0, 255, 204, 0.08);
+  color: #ffffff;
+}
+
+/* 🔡 Tipografía y color del texto */
+.panel-apuesta label {
+  display: block;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: #ffdf6c; /* Dorado suave */
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* ✴️ Select específico (personalizado) */
+.panel-apuesta select {
+  appearance: none;
+  cursor: pointer;
+  background-image: linear-gradient(90deg, rgba(0,255,204,0.2), rgba(0,255,204,0));
+}
+
+/* 🔻 Flecha decorativa del select (custom) */
+.panel-apuesta select::-ms-expand {
+  display: none;
+}
+
+
+.panel-apuesta select:focus,
+.panel-apuesta input[type="number"]:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 8px rgba(0, 255, 204, 0.3);
+}
+
+/* Radios tipo apuesta */
+.tipo-apuesta {
+  margin: 10px 0;
+}
+
+.tipo-apuesta label {
+  display: inline-block;
+  margin-right: 20px;
+  color: #dcdcdc;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.tipo-apuesta input[type="radio"] {
+  accent-color: #00ffcc;
+  margin-right: 8px;
+}
+
+.tipo-apuesta label:hover {
+  color: #00ffcc;
+}
+
+/* 💰 Resultado de apuesta */
+.resultado-apuesta {
+  margin-top: 20px;
+  background: rgba(7, 153, 146, 1);
+  border: 1px solid rgba(0, 255, 204, 0.2);
+  border-radius: 10px;
+  padding: 10px 15px;
+  text-align: center;
+}
+
+.resultado-apuesta span {
+  color: #0a0a0aa9;
+  font-weight: 600;
+}
+
+/* Botón principal */
+#btnConfirmarBrasil {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #00b894, #00ffcc);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#btnConfirmarBrasil:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px rgba(0, 255, 204, 0.4);
+}
+
+/* Animaciones suaves */
+@keyframes fadeInModal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUpModal {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  #modalGPBrasil .modal-content {
+    padding: 25px;
+  }
+  .tabla-pilotos-cuotas th,
+  .tabla-pilotos-cuotas td {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
+/* 📍 Centrar títulos de la tabla de pilotos */
+.tabla-pilotos-cuotas th {
+  text-align: center !important;
+  vertical-align: middle;
+}
+
+/* También centramos las celdas para que todo quede alineado */
+.tabla-pilotos-cuotas td {
+  text-align: center;
+  vertical-align: middle;
+}
+.panel-apuesta {
+  position: relative;
+  padding-bottom: 400px; /* 🔹 más espacio debajo del selector */
+}
+.modal-futbol {
+  background: rgba(15, 35, 45, 0.9);
+  border: 1px solid rgba(0, 255, 204, 0.4);
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 550px;
+  width: 90%;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(0,255,204,0.3);
+  animation: slideUpModal 0.4s ease;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-futbol::-webkit-scrollbar {
+  width: 8px;
+}
+.modal-futbol::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00ffcc, #00b894);
+  border-radius: 4px;
+}
+/* 🎯 MODAL FÚTBOL MODERNO Y ORDENADO */
+#modalFutbol1, #modalFutbol2, #modalFutbol3 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(10px);
+  z-index: 99999;
+  overflow-y: auto;
+  padding: 60px 0;
+}
+
+/* Contenedor */
+.modal-futbol {
+  background: rgba(12, 30, 40, 0.95);
+  border: 1px solid rgba(0, 255, 204, 0.3);
+  border-radius: 16px;
+  padding: 35px;
+  max-width: 520px;
+  width: 90%;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.25);
+  animation: slideUpModal 0.4s ease;
+}
+
+/* 🏟️ Encabezado */
+.encabezado-apuesta {
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+.encabezado-apuesta h2 {
+  font-size: 1.4rem;
+  color: #00ffcc;
+}
+.encabezado-apuesta p {
+  font-size: 0.95rem;
+  color: #cfd8dc;
+}
+
+/* 💸 Cuotas */
+.bloque-cuotas h3 {
+  color: #ffdf6c;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.opciones-cuotas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.opcion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,255,204,0.05);
+  border: 1px solid rgba(0,255,204,0.15);
+  border-radius: 10px;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.opcion:hover {
+  background: rgba(0,255,204,0.1);
+  box-shadow: 0 0 10px rgba(0,255,204,0.2);
+}
+.opcion.seleccionada {
+  background: rgba(0,255,204,0.15);
+  border-color: #00ffcc;
+  box-shadow: 0 0 12px rgba(0,255,204,0.3);
+}
+.opcion .resultado {
+  font-weight: 600;
+}
+.opcion .cuota {
+  font-weight: 700;
+  color: #00ffcc;
+}
+
+/* 💰 Sección de apuesta */
+.bloque-apuesta {
+  margin-top: 25px;
+}
+.bloque-apuesta h3 {
+  text-align: center;
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+.campo {
+  margin-bottom: 15px;
+}
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  color: #cfd8dc;
+}
+.campo input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(0,0,0,0.3);
+  color: #fff;
+}
+.campo input:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 6px rgba(0,255,204,0.3);
+}
+
+/* Resumen apuesta */
+.resumen-apuesta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 12px 15px;
+  background: rgba(0,255,204,0.08);
+  border: 1px solid rgba(0,255,204,0.2);
+  border-radius: 10px;
+}
+.resumen-apuesta p {
+  font-size: 0.85rem;
+  color: #ccc;
+}
+.resumen-apuesta span {
+  font-weight: 700;
+  color: #00ffcc;
+}
+
+/* Botón principal */
+.btn-confirmar {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #00b894, #00ffcc);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-confirmar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(0,255,204,0.4);
+}
+/* 🎯 Select moderno sin imagen */
+.panel-apuesta select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 204, 0.4);
+  background: rgba(8, 25, 35, 0.9); /* fondo oscuro */
+  color: #e0f7fa; /* texto claro */
+  font-size: 1rem;
+  font-weight: 500;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* ✨ Hover */
+.panel-apuesta select:hover {
+  border-color: #00ffcc;
+  background: rgba(0, 255, 204, 0.05);
+}
+
+/* 🔥 Focus (neón elegante) */
+.panel-apuesta select:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+  background: rgba(0, 255, 204, 0.1);
+  color: #ffffff;
+}
+
+/* 🔡 Opciones del menú desplegable */
+.panel-apuesta option {
+  background: #081820;
+  color: #e0f7fa;
+  font-weight: 500;
+  border: none;
+}
+/* ================================
+   🏀 MODALES DE BALONCESTO
+================================== */
+
+/* Fondo general del modal */
+.modal-futbol {
+  background: rgba(10, 25, 35, 0.92);
+  border: 1px solid rgba(0, 255, 204, 0.2);
+  border-radius: 16px;
+  padding: 30px;
+  color: #fff;
+  width: 90%;
+  max-width: 520px;
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.2);
+  animation: slideUpModal 0.35s ease;
+  overflow-y: auto;
+  max-height: 90vh;
+  position: relative;
+  z-index: 9999;
+}
+
+/* Cerrar (X) */
+.modal-futbol .cerrar {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 1.8rem;
+  color: #00ffcc;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.modal-futbol .cerrar:hover {
+  color: #ffdf6c;
+}
+
+/* Título y hora */
+.modal-futbol h2 {
+  font-size: 1.6rem;
+  color: #00ffcc;
+  text-align: center;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+.modal-futbol .hora-partido {
+  text-align: center;
+  color: #b0bec5;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* 📊 Tabla de cuotas */
+.tabla-cuotas-futbol table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.tabla-cuotas-futbol th {
+  background: rgba(0, 255, 204, 0.1);
+  color: #ffdf6c;
+  text-align: center;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tabla-cuotas-futbol td {
+  padding: 12px 14px;
+  text-align: center;
+  color: #e0e0e0;
+  font-size: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.tabla-cuotas-futbol td:hover {
+  background: rgba(0, 255, 204, 0.1);
+  transform: scale(1.03);
+}
+
+/* 💰 Panel de apuesta */
+.panel-apuesta-futbol {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 255, 204, 0.15);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 204, 0.05);
+}
+
+/* Campos */
+.panel-apuesta-futbol label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 500;
+  color: #cfd8dc;
+  font-size: 0.95rem;
+}
+
+.panel-apuesta-futbol input[type="text"],
+.panel-apuesta-futbol input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 204, 0.3);
+  background: rgba(8, 25, 35, 0.85);
+  color: #e0f7fa;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.panel-apuesta-futbol input:focus {
+  border-color: #00ffcc;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+  background: rgba(0, 255, 204, 0.1);
+}
+
+/* 📈 Resultado de apuesta */
+.resultado-apuesta {
+  margin-top: 20px;
+  background: rgba(0, 255, 204, 0.07);
+  border: 1px solid rgba(0, 255, 204, 0.2);
+  border-radius: 10px;
+  padding: 12px 15px;
+  text-align: center;
+}
+.resultado-apuesta p {
+  color: #cfd8dc;
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+.resultado-apuesta span {
+  color: #00ffcc;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* 🟢 Botón principal */
+.btn-apostar, .btn-confirmar {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #00b894, #00ffcc);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-apostar:hover, .btn-confirmar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 14px rgba(0, 255, 204, 0.5);
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .modal-futbol {
+    padding: 20px;
+  }
+  .tabla-cuotas-futbol th, .tabla-cuotas-futbol td {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
